@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Postman + Newman + Jira Bug Automation
 
 This project runs a Postman API test collection from the command line and
@@ -150,6 +150,3 @@ What happens:
 - For each failure, `requests.post()` calls Jira's `POST /rest/api/3/issue`
   endpoint using HTTP Basic Auth (`email` + `API token`), which is Jira
   Cloud's standard way to authenticate API requests.
-=======
-# postman-newman-jira-automation
->>>>>>> 8e875b326b0fca978389f778b19742ce99a5f0de
