@@ -1,0 +1,4 @@
+.env
+newman-report.json
+__pycache__/
+*.pyc
