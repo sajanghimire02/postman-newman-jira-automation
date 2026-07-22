@@ -30,6 +30,21 @@ postman-newman-jira-automation/
 └── README.md
 ```
 
+## Project Screenshots
+
+<table>
+  <tr>
+    <td align="center"><b>1. Test Pass</b></td>
+    <td align="center"><b>2. Test Fail & Assertion</b></td>
+    <td align="center"><b>3. Jira Bug Created</b></td>
+  </tr>
+  <tr>
+    <td><img src="test%20pass%20-no%20jira%20need%20to%20be%20created.png" width="300"></td>
+    <td><img src="test%20fail%20creating%20jira%20bug%20-assertion.png" width="300"></td>
+    <td><img src="after%20test%20fail-%20bug%20create%20-atlassiannet.png" width="300"></td>
+  </tr>
+</table>
+
 ## Prerequisites
 
 - **Python 3.8+**
